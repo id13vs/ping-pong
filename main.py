@@ -1,5 +1,5 @@
 import pygame
-from pygame.sprite import Sprite
+import pygame.sprite as sprite
 
 pygame.init()
 
@@ -13,7 +13,7 @@ clock = pygame.time.Clock()
 FPS = 60
 
 
-class GameSprite(Sprite):
+class GameSprite(sprite.Sprite):
     def __init__(self, image, x, y, speed, width, height):
         super().__init__()
         self.speed = speed
